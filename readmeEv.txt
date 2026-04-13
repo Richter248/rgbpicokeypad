@@ -1,0 +1,1 @@
+Paste this onto the Pico with the normal circuitpython uf2 and edit the code to have different keybinds
